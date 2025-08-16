@@ -1,0 +1,50 @@
+[
+  {
+    "ImageName": "iphone15_front.jpg",
+    "ProductId": 1
+  },
+  {
+    "ImageName": "iphone15_back.jpg",
+    "ProductId": 1
+  },
+  {
+    "ImageName": "galaxy_s23_front.jpg",
+    "ProductId": 2
+  },
+  {
+    "ImageName": "galaxy_s23_back.jpg",
+    "ProductId": 2
+  },
+  {
+    "ImageName": "men_tshirt.jpg",
+    "ProductId": 3
+  },
+  {
+    "ImageName": "women_dress.jpg",
+    "ProductId": 4
+  },
+  {
+    "ImageName": "csharp_book_cover.jpg",
+    "ProductId": 5
+  },
+  {
+    "ImageName": "blender.jpg",
+    "ProductId": 6
+  },
+  {
+    "ImageName": "microwave.jpg",
+    "ProductId": 7
+  },
+  {
+    "ImageName": "football.jpg",
+    "ProductId": 8
+  },
+  {
+    "ImageName": "tennis_racket.jpg",
+    "ProductId": 9
+  },
+  {
+    "ImageName": "hp_probook.jpg",
+    "ProductId": 10
+  }
+]

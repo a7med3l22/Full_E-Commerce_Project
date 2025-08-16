@@ -1,0 +1,62 @@
+[
+  {
+    "Name": "iPhone 15",
+    "Description": "Latest Apple smartphone with advanced features.",
+    "Price": 1200.00,
+    "CategoryId": 1
+  },
+  {
+    "Name": "Samsung Galaxy S23",
+    "Description": "Flagship Android smartphone with excellent camera.",
+    "Price": 999.99,
+    "CategoryId": 1
+  },
+  {
+    "Name": "Men T-Shirt",
+    "Description": "Cotton t-shirt with modern design.",
+    "Price": 25.50,
+    "CategoryId": 2
+  },
+  {
+    "Name": "Women Dress",
+    "Description": "Elegant evening dress for special occasions.",
+    "Price": 79.99,
+    "CategoryId": 2
+  },
+  {
+    "Name": "C# Programming Book",
+    "Description": "Comprehensive guide for learning C# programming.",
+    "Price": 45.99,
+    "CategoryId": 3
+  },
+  {
+    "Name": "Cooking Blender",
+    "Description": "High speed blender for kitchen use.",
+    "Price": 150.00,
+    "CategoryId": 4
+  },
+  {
+    "Name": "Microwave Oven",
+    "Description": "Compact microwave oven with grill function.",
+    "Price": 220.00,
+    "CategoryId": 4
+  },
+  {
+    "Name": "Football",
+    "Description": "Professional size 5 football.",
+    "Price": 30.00,
+    "CategoryId": 5
+  },
+  {
+    "Name": "Tennis Racket",
+    "Description": "Lightweight racket for beginners and pros.",
+    "Price": 120.00,
+    "CategoryId": 5
+  },
+  {
+    "Name": "Laptop HP ProBook",
+    "Description": "Business laptop with Intel i7 processor.",
+    "Price": 1350.00,
+    "CategoryId": 1
+  }
+]

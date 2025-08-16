@@ -1,0 +1,23 @@
+[
+  {
+
+    "Name": "Electronics",
+    "Description": "Devices and gadgets like phones, laptops, and accessories."
+  },
+  {
+    "Name": "Clothing",
+    "Description": "Men and women clothing, shoes, and fashion accessories."
+  },
+  {
+    "Name": "Books",
+    "Description": "Wide collection of educational, fictional, and non-fictional books."
+  },
+  {
+    "Name": "Home Appliances",
+    "Description": "Essential appliances for home and kitchen."
+  },
+  {
+    "Name": "Sports",
+    "Description": "Sports equipment and accessories."
+  }
+]
